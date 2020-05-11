@@ -29,3 +29,16 @@
 
 
 [Checking the Status Light](https://www.vive.com/us/support/wireless-tracker/category_howto/checking-the-status-light.html)
+
+
+## Pogo Pins
+
+| Pin No. | Type | Button | Description |
+| --- | --- | --- | --- |
+| 1 | Digital Output | Vibrator | General purpose output pin |
+| 2 | GND |  | Ground |
+| 3 | Digital/Power Input | Grip | General purpose input pin: Internal pull up resistor to VDD, Active-low, Power input pin |
+| 4 | Digital Input | Trigger | General purpose input pin: Internal pull up resistor to VDD, Active-low |
+| 5 | Digital Input | Trackpad | General purpose input pin: Internal pull up resistor to VDD, Active-low |
+| 6 | Digital Input | Menu | General purpose input pin: Internal pull up resistor to VDD, Active-low |
+
