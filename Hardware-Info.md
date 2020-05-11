@@ -25,5 +25,7 @@
 | Blink Blue | Pairing Mode |
 | Blue | Connected|
 | Orange | Charging Mode |
+| White | Full Charged (Off) |
+
 
 [Checking the Status Light](https://www.vive.com/us/support/wireless-tracker/category_howto/checking-the-status-light.html)
