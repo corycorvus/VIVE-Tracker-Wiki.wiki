@@ -37,12 +37,23 @@ Welcome to the VIVE Tracker Wiki!
 
 ## Code
 
-https://github.com/JamesBear/vive_ik_demo
-https://github.com/ViveSoftware/ViveTrackerExperiencePrototype
-https://github.com/sergiobd/ViveTrackerUtilities
-https://github.com/dariol/ViveTrackedCameraUnity
+[VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
+A full body tracking demo using HTC Vive and Trackers
+
+[VIVE Tracker Experience Prototype](https://github.com/ViveSoftware/ViveTrackerExperiencePrototype)
+Several prototypes demonstrating different experiences using Vive Trackers
+
+[VIVE Tracker Utilities](https://github.com/sergiobd/ViveTrackerUtilities)
+Utilities for using a Vive Tracker without HMD
+
+[VIVE Tracked Camera Unity](https://github.com/dariol/ViveTrackedCameraUnity)
+Unity example based on OpenVR's Tracked Camera sample code.
 
 
 ## Videos
-https://youtu.be/zs6uNttLh-k
-https://youtu.be/QSVueDjI86g
+[Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
+Simple ways for using the Vive Tracker with SteamVR 2.0
+
+[Dual Follow Focus + Dual Vive Tracker](https://youtu.be/QSVueDjI86g)
+Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
+
