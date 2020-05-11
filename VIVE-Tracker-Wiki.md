@@ -35,6 +35,8 @@ Welcome to the VIVE Tracker Wiki!
 
 [Getting started with the HTC Vive Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
 
+[How to use Vive Trackers without Vive headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
+
 ## Code
 
 [VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
@@ -54,7 +56,9 @@ Unity example based on OpenVR's Tracked Camera sample code.
 [Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
 Simple ways for using the Vive Tracker with SteamVR 2.0
 
+[How to use Unity3D Vive Trackers POGO Pins](https://www.youtube.com/watch?v=MCiGpOSZM8A)
+
+[How to use SteamVR HTC Vive Trackers in Unity3D](https://www.youtube.com/watch?v=HyJPNzyADck)
+
 [Dual Follow Focus + Dual Vive Tracker](https://youtu.be/QSVueDjI86g)
 Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
-
-[How to use Unity3D Vive Trackers POGO Pins](https://www.youtube.com/watch?v=MCiGpOSZM8A)
