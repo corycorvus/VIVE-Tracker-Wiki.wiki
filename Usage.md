@@ -5,4 +5,39 @@ To turn VIVE Tracker (2018) on, briefly press the Power button.
 ## Power Off
 To turn VIVE Tracker (2018) off, press the Power button for 5 seconds.
 
+## Reset
+To reset Vive Tracker, connect it to your computer using the supplied USB cable, and
+then press and hold the Power button for 10 seconds.
+
+## Auto Power Off
+* The battery is drained
+* Pairing has timed out after being idle for more than 30 seconds
+* There was no user movement for 5 minutes
+
+## Firmware Update
+1. From your computer, open the SteamVR app.
+2. Using the supplied USB cable, connect the Vive Tracker to one of your computer’s
+USB ports. The firmware update will start automatically once tracker is detected by
+the SteamVR
+
+Warning: Do not unplug the micro-USB cable any time before the firmware update is
+complete. Doing so could result in a firmware error.
+
+## Dongle Pairing
+1. Turn on the headset and pair the2 controllers.
+2. Connect the dongle to your computer.
+3. Turn on Vive Tracker to start the pairing process
+automatically.
+
+Warning: If Vive Tracker cannot be automatically
+paired the first time, the dongle may pair with
+another equipment.
+
+To manually pair Vive Tracker, open the SteamVR
+app, tap the down arrow, and then select Devices >
+Pair Controller. Follow the on-screen instructions to
+complete the process. 
+
+
+
 
