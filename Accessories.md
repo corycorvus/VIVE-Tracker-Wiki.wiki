@@ -1,4 +1,5 @@
 * TrackStrap by Rebuff Reality
 * TrackBelt by Rebuff Reality
-* Racket Sports Set
+* Tracker Powerbank by Rebuff Reality
 * Hyper Blaster by Hyperkin
+* Racket Sports Set
