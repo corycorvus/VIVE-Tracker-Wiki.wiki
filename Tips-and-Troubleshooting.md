@@ -1,5 +1,6 @@
 ## Tips
-* Space out dongles
+* Space out dongles to prevent interference
+* Disable nearby 2.4Ghz WiFi to prevent channel interference
 
 
 ## Tracker doesn't power on
