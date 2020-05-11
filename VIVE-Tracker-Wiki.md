@@ -39,7 +39,7 @@ Welcome to the VIVE Tracker Wiki!
 
 [How to use VIVE Trackers without VIVE headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
 
-[How to manage VIVE Tracker Roles](https://forum.vive.com/topic/5849-how-to-manage-your-trackers/)
+[How to manage VIVE Tracker Roles using VIU](https://forum.vive.com/topic/5849-how-to-manage-your-trackers/)
 
 ## Code
 
@@ -55,6 +55,7 @@ Utilities for using a Vive Tracker without HMD
 [VIVE Tracked Camera Unity](https://github.com/dariol/ViveTrackedCameraUnity)
 Unity example based on OpenVR's Tracked Camera sample code.
 
+[Vive Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
 
 ## Videos
 [Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
