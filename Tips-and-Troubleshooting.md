@@ -2,7 +2,7 @@
 * Space out dongles to prevent interference
 * Disable nearby 2.4Ghz WiFi to prevent channel interference
 * SteamVR Settings --> Startup / Shutdown --> set "Turn off controllers after" to "Never", and set "Turn off controllers when exiting SteamVR" to "Off"
-* Do not use trackers near Leap Motion [Link](https://forums.leapmotion.com/t/leap-motion-interferes-tracking-of-vive-tracker/6215/36)
+* Do not use trackers near Leap Motion due to IR interference [Link](https://forums.leapmotion.com/t/leap-motion-interferes-tracking-of-vive-tracker/6215/36)
 
 ## Tracker doesn't power on
 
