@@ -21,7 +21,7 @@ Welcome to the VIVE Tracker Wiki!
 ## Files
 [VIVE Tracker (2018) Developer Guideline v1.0](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker(2018)_Developer+Guidelines_v1.0.pdf)
 
-[VIVE Tracker Developer Guideline v1.5](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker_Developer_Guidelines_v1.5.pdf]
+[VIVE Tracker Developer Guideline v1.5](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker_Developer_Guidelines_v1.5.pdf)
 
 [VIVE Tracker 3D Model](https://dl.vive.com/Tracker/3D_model/TRACKER-3D.zip)
 
