@@ -1,4 +1,4 @@
-Welcome to the VIVE-Tracker-Wiki wiki!
+Welcome to the VIVE Tracker Wiki!
 
 
 TODO
