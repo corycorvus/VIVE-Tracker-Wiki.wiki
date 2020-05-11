@@ -19,6 +19,7 @@ then press and hold the Power button for 10 seconds.
 2. Using the supplied USB cable, connect the Vive Tracker to one of your computer’s
 USB ports. The firmware update will start automatically once tracker is detected by
 the SteamVR
+3. When the update is complete, click Done.
 
 Warning: Do not unplug the micro-USB cable any time before the firmware update is
 complete. Doing so could result in a firmware error.
