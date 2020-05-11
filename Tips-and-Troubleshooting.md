@@ -1,3 +1,7 @@
+## Tips
+* Space out dongles
+
+
 ## Tracker doesn't power on
 
 ## Tracker drifts
