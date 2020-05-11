@@ -35,9 +35,11 @@ Welcome to the VIVE Tracker Wiki!
 
 ## Guides
 
-[Getting started with the HTC Vive Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
+[Getting started with the HTC VIVE Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
 
-[How to use Vive Trackers without Vive headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
+[How to use VIVE Trackers without VIVE headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
+
+[How to manage VIVE Tracker Roles](https://forum.vive.com/topic/5849-how-to-manage-your-trackers/)
 
 ## Code
 
