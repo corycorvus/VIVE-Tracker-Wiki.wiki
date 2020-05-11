@@ -1,3 +1,5 @@
+![Vive Tracker](https://developer.vive.com/media/filer_public/55/9c/559c48e7-7ce6-4fc7-80e4-9554a0df834d/tracker-s01-min.png)
+
 Welcome to the VIVE Tracker Wiki!
 
 
