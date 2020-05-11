@@ -1,7 +1,7 @@
 ## Tips
 * Space out dongles to prevent interference
 * Disable nearby 2.4Ghz WiFi to prevent channel interference
-
+* SteamVR Settings --> Startup / Shutdown --> set "Turn off controllers after" to "Never", and set "Turn off controllers when exiting SteamVR" to "Off"
 
 ## Tracker doesn't power on
 
