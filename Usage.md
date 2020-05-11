@@ -40,5 +40,7 @@ Pair Controller. Follow the on-screen instructions to
 complete the process. 
 
 
-
-
+## Maximum Trackers
+The maximum number of tracking objects that
+can be adopted is 11 units of Vive Tracker, plus 2 Vive
+controllers.
