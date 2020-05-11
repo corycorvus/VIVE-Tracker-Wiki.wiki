@@ -1,9 +1,11 @@
 
 ## Power On
 To turn VIVE Tracker (2018) on, briefly press the Power button.
+To turn VIVE Tracker on, briefly press the Power button or connect a USB cable.
+
 
 ## Power Off
-To turn VIVE Tracker (2018) off, press the Power button for 5 seconds.
+To turn VIVE Tracker off, press the Power button for 5 seconds.
 
 ## Reset
 To reset Vive Tracker, connect it to your computer using the supplied USB cable, and
