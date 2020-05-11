@@ -1,6 +1,7 @@
 
 ## Power On
 To turn VIVE Tracker (2018) on, briefly press the Power button.
+
 To turn VIVE Tracker on, briefly press the Power button or connect a USB cable.
 
 
