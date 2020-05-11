@@ -7,7 +7,6 @@ Welcome to the VIVE Tracker Wiki!
 - Version differences
 - Tracking Issues
 - Connection Issues
-- Attachments
 - Debug App
 - VIVE Tracker Role Changer (Deprecated)
 
