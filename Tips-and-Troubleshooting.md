@@ -1,6 +1,7 @@
 ## Tracking Tips
 * Update firmware
 * Space out receiver dongles to prevent interference
+* Add base stations (Up to 4 total with version 2.0) to prevent tracking occlusion
 * Use a good dedicated USB controller or external powered USB hub for solving bandwidth issues and clean USB power supply issues
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
@@ -36,12 +37,3 @@
 
 ## Base Station light blinking red
 * Hardware failure. Contact HTC Support for RMA.
-
-## Troubleshooting
-- USB host / cards
-- Bandwidth
-- SteamVR logs
-- Metal / RF interference
-- Reflection
-- Vibration
-- adding base stations
