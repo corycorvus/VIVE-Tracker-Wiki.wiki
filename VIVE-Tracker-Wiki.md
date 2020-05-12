@@ -2,7 +2,6 @@
 
 
 
-
 Welcome to the VIVE Tracker Wiki!
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
@@ -16,21 +15,9 @@ Welcome to the VIVE Tracker Wiki!
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 
-## TODO
-- Version differences
-- Tracking Issues
-- Connection Issues
-- Debug App
-- VIVE Tracker Role Changer (Deprecated - DO NOT USE!!!)
 
 
-## Troubleshooting
-- USB host / cards
-- Bandwidth
-- SteamVR logs
-- Metal / RF interference
-- Reflection
-- Vibration
+
 
 
 ## Official Files
@@ -104,3 +91,11 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 [VIVE Controller Bracket](https://drive.google.com/file/d/1HT_n5J7Fw63IO4khV0m_PtGp7dAZ_nVh/view?usp=sharing&fbclid=IwAR1NUgVnuInJOlATUSdUjWQDcW9kDSTauP_y8lZUWDsHBRiYW_-y3VBK0bw)
 
 [VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
+
+
+## TODO
+- Version differences
+- Tracking Issues
+- Connection Issues
+- Debug App
+- VIVE Tracker Role Changer (Deprecated - DO NOT USE!!!)
