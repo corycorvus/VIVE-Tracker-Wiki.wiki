@@ -1,4 +1,5 @@
-![VIVE Tracker 2018](https://user-images.githubusercontent.com/3579516/81639513-ff10e780-93d0-11ea-97f5-fd2e49693c2d.png)
+
+![tracker features](https://user-images.githubusercontent.com/3579516/81723742-28b12980-9438-11ea-94af-42eacc400a17.jpg)
 
 
 ## Power On
