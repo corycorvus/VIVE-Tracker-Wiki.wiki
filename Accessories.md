@@ -7,6 +7,8 @@
 * PP Gun VR+ by BeswinVR
 
 ## Stores
+[VIVE](https://www.vive.com/us/accessory/)
+
 [Rebuff Reality](https://rebuffreality.com/collections/vive-products)
 
 [Hyperkin Labs](https://hyperkinlab.com/products/vr/)
