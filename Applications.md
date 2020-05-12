@@ -60,5 +60,7 @@ VRChat
 
 ## List of VR Apps
 
+Liv
+
 Natural Locomotion
 
