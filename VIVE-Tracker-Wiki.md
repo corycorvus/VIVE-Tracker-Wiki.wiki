@@ -37,6 +37,8 @@ Welcome to the VIVE Tracker Wiki!
 
 [SteamVR Error Codes](https://developer.valvesoftware.com/wiki/SteamVR/Error_Codes)
 
+[Triad Semiconductor SteamVR Tracking](https://www.triadsemi.com/steamvr-tracking/)
+
 ## Guides
 
 [Getting started with the HTC VIVE Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
