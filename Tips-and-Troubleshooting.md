@@ -54,3 +54,11 @@
 
 ## Base Station light blinking red
 * Hardware failure. Contact HTC Support for RMA.
+
+## Unpair all SteamVR devices
+1. On the PC, browse to C:\Program Files(x86)\Steam\steamapps\common\SteamVR\tools\lighthouse\bin\win32
+2. Run exe
+3. Type "unpairall" in the console window and then hit enter.
+4. Once finished, the console window will display two identifiers as confirmation.
+5. Close the console and restart SteamVR.
+
