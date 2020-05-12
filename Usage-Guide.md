@@ -3,16 +3,16 @@
 
 
 ## Power On
-To turn VIVE Tracker (2018) on, briefly press the Power button.
-
 To turn VIVE Tracker on, briefly press the Power button or connect a USB cable.
+
+To turn VIVE Tracker (2018) on, briefly press the Power button.
 
 
 ## Power Off
 To turn VIVE Tracker off, press the Power button for 5 seconds.
 
 ## Reset
-To reset Vive Tracker, connect it to your computer using the supplied USB cable, and
+To reset a VIVE Tracker, connect it to your computer using the supplied USB cable, and
 then press and hold the Power button for 10 seconds.
 
 ## Auto Power Off
@@ -22,31 +22,28 @@ then press and hold the Power button for 10 seconds.
 
 ## Firmware Update
 1. From your computer, open the SteamVR app.
-2. Using the supplied USB cable, connect the Vive Tracker to one of your computer’s
-USB ports. The firmware update will start automatically once tracker is detected by
-the SteamVR
+2. Using the supplied USB cable, connect the VIVE Tracker to one of your computer’s
+USB ports. The firmware update will start automatically once a tracker is detected by SteamVR.
 3. When the update is complete, click Done.
 
 Warning: Do not unplug the micro-USB cable any time before the firmware update is
 complete. Doing so could result in a firmware error.
 
 ## Dongle Pairing
-1. Turn on the headset and pair the2 controllers.
+1. Turn on the headset and pair the 2 controllers.
 2. Connect the dongle to your computer.
-3. Turn on Vive Tracker to start the pairing process
-automatically.
+3. Turn on VIVE Tracker to start the pairing process automatically.
 
-Warning: If Vive Tracker cannot be automatically
+Warning: If VIVE Tracker cannot be automatically
 paired the first time, the dongle may pair with
-another equipment.
+other equipment.
 
-To manually pair Vive Tracker, open the SteamVR
+To manually pair VIVE Tracker, open the SteamVR
 app, tap the down arrow, and then select Devices >
 Pair Controller. Follow the on-screen instructions to
 complete the process. 
 
 
 ## Maximum Trackers
-The maximum number of tracking objects that
-can be adopted is 11 units of Vive Tracker, plus 2 Vive
-controllers.
+The maximum number of tracking objects that can be adopted is 
+11 units of VIVE Tracker, plus 2 VIVE controllers.
