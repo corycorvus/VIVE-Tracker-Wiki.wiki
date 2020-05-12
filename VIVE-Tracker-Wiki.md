@@ -55,9 +55,10 @@ Several prototypes demonstrating different experiences using Vive Trackers
 Utilities for using a Vive Tracker without HMD
 
 [VIVE Tracked Camera Unity](https://github.com/dariol/ViveTrackedCameraUnity)
-Unity example based on OpenVR's Tracked Camera sample code.
+Unity example based on OpenVR's Tracked Camera sample code
 
 [Vive Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
+Unity cross platform VR input
 
 ## Videos
 [Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
