@@ -1,9 +1,13 @@
 ## Tips
-* Space out dongles to prevent interference
+* Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures)
+* Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
+* Space out receiver dongles to prevent interference
 * Disable nearby 2.4Ghz WiFi to prevent channel interference
+* Disable nearby bluetooth devices (2.4 to 2.4835 GHz)
 * SteamVR Settings --> Startup / Shutdown --> set "Turn off controllers after" to "Never", and set "Turn off controllers when exiting SteamVR" to "Off"
-* Do not use trackers near Leap Motion due to IR interference [Link](https://forums.leapmotion.com/t/leap-motion-interferes-tracking-of-vive-tracker/6215/36)
 * Use an external powered USB hub for multiple dongles and fixing clean power supply issues
+* Do not use the "VIVE Tracker Role Changer" exe tool (Deprecated)
+* Create a SteamVR System Report and check the logs for advanced troubleshooting
 
 ## Tracker doesn't power on
 
