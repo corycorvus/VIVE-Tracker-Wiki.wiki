@@ -15,7 +15,7 @@
 
 
 ## SteamVR Base Stations
-* Clean base stations
+* [Clean base stations](https://www.vive.com/us/support/vive-pro/category_howto/cleaning-the-base-stations.html)
 * Securely mount base stations
 * All base stations have green light
 * [Valve SteamVR Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
