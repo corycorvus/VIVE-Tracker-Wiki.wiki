@@ -42,3 +42,4 @@
 | 5 | Digital Input | Trackpad | General purpose input pin: Internal pull up resistor to VDD, Active-low |
 | 6 | Digital Input | Menu | General purpose input pin: Internal pull up resistor to VDD, Active-low |
 
+* See Developer Guideline for more info about pogo pins and input
