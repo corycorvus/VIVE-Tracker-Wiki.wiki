@@ -76,6 +76,10 @@ Unity example based on OpenVR's Tracked Camera sample code
 [Vive Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
 Unity cross platform VR input
 
+[Logitech Bridge SDK](https://github.com/Logitech/logi_bridge_sdk)
+Provide the SW components for a logitech VR tracked keyboard and some augmentation features.
+
+
 ## Videos
 [Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
 Simple ways for using the Vive Tracker with SteamVR 2.0
@@ -96,6 +100,7 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 [VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
 
+[Logitech Keyboard Bridge Adapter](https://github.com/Logitech/logi_bridge_sdk/raw/master/documentation/Adapter/bridge_adapter.stl)
 
 ## Official Store
 [VIVE Tracker](https://www.vive.com/us/vive-tracker/)
