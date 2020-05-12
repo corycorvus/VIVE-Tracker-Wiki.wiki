@@ -37,7 +37,8 @@
 
 ## RF / BT Frequency
 2.402-2.48 GHz
-[FCC Report](https://fccid.io/NM82PYV100)
+
+[FCC](https://fccid.io/NM82PYV100)
 
 ## Pogo Pins
 
