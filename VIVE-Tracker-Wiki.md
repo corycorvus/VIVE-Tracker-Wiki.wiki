@@ -33,6 +33,8 @@ Welcome to the VIVE Tracker Wiki!
 
 [VIVE Tracker Developer Page](https://developer.vive.com/us/vive-tracker-for-developer/)
 
+[SteamVR Troubleshooting](https://support.steampowered.com/kb_article.php)
+
 [SteamVR Error Codes](https://developer.valvesoftware.com/wiki/SteamVR/Error_Codes)
 
 ## Guides
