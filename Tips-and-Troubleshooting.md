@@ -30,3 +30,4 @@
 - Metal / RF interference
 - Reflection
 - Vibration
+- adding base stations
