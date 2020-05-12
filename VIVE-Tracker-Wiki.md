@@ -49,6 +49,12 @@ Welcome to the VIVE Tracker Wiki!
 
 [How to manage VIVE Tracker Roles using VIU](https://forum.vive.com/topic/5849-how-to-manage-your-trackers/)
 
+[SteamVR Dongle Flashing Guide](https://github.com/ykeara/SteamVR-Dongle-Flash)
+
+[DIY VIVE Tracker Battery Guide](https://github.com/ykeara/hardware_vivetrackerbattery)
+
+[Use the VIVE Tracker without a headset](https://github.com/n1ckfg/ViveTrackerExample)
+
 ## Code
 
 [VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
@@ -78,3 +84,6 @@ Simple ways for using the Vive Tracker with SteamVR 2.0
 Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 
+## 3D Printing
+
+[VIVE Tracker Dock with Side-Tightening Wheel](https://www.thingiverse.com/thing:2266132)
