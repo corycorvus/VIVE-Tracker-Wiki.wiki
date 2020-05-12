@@ -8,7 +8,7 @@ Welcome to the VIVE Tracker Wiki!
 - Tracking Issues
 - Connection Issues
 - Debug App
-- VIVE Tracker Role Changer (Deprecated)
+- VIVE Tracker Role Changer (Deprecated - DO NOT USE!!!)
 
 
 ## Troubleshooting
@@ -31,7 +31,9 @@ Welcome to the VIVE Tracker Wiki!
 
 ## Links
 
-[Official VIVE Tracker Developer Page](https://developer.vive.com/us/vive-tracker-for-developer/)
+[VIVE Tracker Developer Page](https://developer.vive.com/us/vive-tracker-for-developer/)
+
+[SteamVR Error Codes](https://developer.valvesoftware.com/wiki/SteamVR/Error_Codes)
 
 ## Guides
 
