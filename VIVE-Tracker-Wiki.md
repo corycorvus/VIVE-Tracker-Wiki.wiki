@@ -97,7 +97,5 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 ## TODO
 - Version differences
-- Tracking Issues
-- Connection Issues
 - Debug App
 - VIVE Tracker Role Changer (Deprecated - DO NOT USE!!!)
