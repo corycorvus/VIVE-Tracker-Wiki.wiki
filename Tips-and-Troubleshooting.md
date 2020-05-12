@@ -6,7 +6,7 @@
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
 * Reduce magnetic interference (no strong magnets or metal near trackers, see Developer Guidelines)
-* Disable nearby 2.4Ghz WiFi to prevent channel interference
+* Disable nearby 2.4Ghz WiFi (or switch to 5Ghz) to prevent channel interference
 * Disable nearby bluetooth devices (2.4 to 2.4835 GHz)
 * SteamVR Settings --> Startup / Shutdown --> set "Turn off controllers after" to "Never", and set "Turn off controllers when exiting SteamVR" to "Off"
 * Upgrade computer if having CPU/GPU performance issues
@@ -28,8 +28,11 @@
 
 ## Tracker doesn't pair
 
-## Wireless pairing
+
+## Wireless pairing tips
 * Ensure you have connected a USB dongle for each tracker
+* Disable nearby bluetooth devices
+* Place tracker within line of sight or near dongle
 
 ## How to tell if tracking
 * SteamVR Tracker Icon Solid = Tracking
