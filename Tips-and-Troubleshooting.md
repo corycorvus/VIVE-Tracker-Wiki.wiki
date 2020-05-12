@@ -23,6 +23,9 @@
 * SteamVR Tracker Icon Solid = Tracking
 * SteamVR Tracker Icon Flashing = Tracking Lost
 
+## Base Station light blinking red
+* Hardware failure. Contact HTC Support for RMA.
+
 ## Troubleshooting
 - USB host / cards
 - Bandwidth
