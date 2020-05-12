@@ -25,9 +25,16 @@
 
 
 ## Tracker doesn't power on
+* Connect it to your computer using the supplied USB cable
+* Reset VIVE Tracker (press and hold the Power button for 10 seconds)
+
 
 ## Tracker doesn't pair
-
+* Start SteamVR (Vive controllers off and unplugged)
+* Connect the tracker dongle to the PC
+* Put the tracker in pairing mode (press and hold the Power button until blinking)
+* Select Devices>Pair Controller in the SteamVR settings
+* Tracker status light turns green when it is paired
 
 ## Wireless pairing tips
 * Ensure you have connected a USB dongle for each tracker
