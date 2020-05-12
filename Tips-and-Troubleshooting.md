@@ -35,8 +35,8 @@
 * Place tracker within line of sight or near dongle
 
 ## How to tell if tracking
-* SteamVR Tracker Icon Solid = Tracking
-* SteamVR Tracker Icon Flashing = Tracking Lost
+* SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Solid = Tracking
+* SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Flashing = Tracking Lost
 
 ## Base Station light blinking red
 * Hardware failure. Contact HTC Support for RMA.
