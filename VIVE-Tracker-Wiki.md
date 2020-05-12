@@ -98,13 +98,28 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 VIVE Trackers
 
 ## 3D Models & Printing
 
+[VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
+
 [VIVE Tracker Dock with Side-Tightening Wheel](https://www.thingiverse.com/thing:2266132)
 
 [VIVE Controller Bracket](https://github.com/corycorvus/VIVE-Tracker-Wiki/files/4613466/160927-controller-bracket-v7_id.zip)
 
-[VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
-
 [Logitech Keyboard Bridge Adapter](https://github.com/Logitech/logi_bridge_sdk/raw/master/documentation/Adapter/bridge_adapter.stl)
+
+[VIVE Tracker Band Adapter (Belt/Strap)](https://www.thingiverse.com/thing:2213567)
+
+[VIVE Tracker Hot Shoe Adapter (Camera)](https://www.thingiverse.com/thing:2213549)
+
+[VIVE Tracker Shoe Adapter](https://www.thingiverse.com/thing:2857894)
+
+[VIVE Tracker Charge Dock](https://www.thingiverse.com/thing:2540120)
+
+[VR Beer Finder](https://www.thingiverse.com/thing:3899456)
+
+[VIVE Tracker Vibration Mount](https://www.thingiverse.com/thing:2370136)
+
+[VIVE Tracker cover for chroma key(Green screen)](https://www.thingiverse.com/thing:3334805)
+
 
 ## Official Store
 [VIVE Tracker](https://www.vive.com/us/vive-tracker/)
