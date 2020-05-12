@@ -20,7 +20,7 @@ Welcome to the VIVE Tracker Wiki!
 - Vibration
 
 
-## Files
+## Official Files
 [VIVE Tracker (2018) Developer Guideline v1.0](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker(2018)_Developer+Guidelines_v1.0.pdf)
 
 [VIVE Tracker Developer Guideline v1.5](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker_Developer_Guidelines_v1.5.pdf)
@@ -84,6 +84,10 @@ Simple ways for using the Vive Tracker with SteamVR 2.0
 Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 
-## 3D Printing
+## 3D Models & Printing
 
 [VIVE Tracker Dock with Side-Tightening Wheel](https://www.thingiverse.com/thing:2266132)
+
+[VIVE Controller Bracket](https://drive.google.com/file/d/1HT_n5J7Fw63IO4khV0m_PtGp7dAZ_nVh/view?usp=sharing&fbclid=IwAR1NUgVnuInJOlATUSdUjWQDcW9kDSTauP_y8lZUWDsHBRiYW_-y3VBK0bw)
+
+[VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
