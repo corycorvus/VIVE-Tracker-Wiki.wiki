@@ -98,8 +98,11 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 ## Official Store
 [VIVE Tracker](https://www.vive.com/us/vive-tracker/)
+
 [Base Station 1.0](https://www.vive.com/us/accessory/base-station/)
+
 [Base Station 2.0](https://store.steampowered.com/app/1059570/Valve_Index_Base_Station/)
+
 
 ## TODO
 - Version differences
