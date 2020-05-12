@@ -3,6 +3,7 @@
 
 
 Welcome to the VIVE Tracker Wiki!
+
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
