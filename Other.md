@@ -9,4 +9,4 @@ OpenVR: X(right), Y(up), Z(backward)
 ## IR Frequency
 ~850nm IR
 
-## BT Frequency
+## RF / BT Frequency
