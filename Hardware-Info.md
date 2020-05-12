@@ -31,6 +31,14 @@
 [Checking the Status Light](https://www.vive.com/us/support/wireless-tracker/category_howto/checking-the-status-light.html)
 
 
+## IR Frequency
+~850nm IR
+
+
+## RF / BT Frequency
+2.402-2.48 GHz
+
+
 ## Pogo Pins
 
 | Pin No. | Type | Button | Description |
