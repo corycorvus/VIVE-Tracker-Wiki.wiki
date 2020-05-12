@@ -1,7 +1,7 @@
 ## Tracking Tips
 * Update firmware
 * Space out receiver dongles to prevent interference
-* Use an external powered USB hub for multiple dongles and for fixing clean USB power supply issues
+* Use a good dedicated USB controller or external powered USB hub for solving bandwidth issues and clean USB power supply issues
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
 * Reduce magnetic interference (no strong magnets or metal near trackers, see Developer Guidelines)
