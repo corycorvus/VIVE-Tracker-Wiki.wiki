@@ -1,4 +1,5 @@
 ## Tips
+* Clean base stations
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
 * Space out receiver dongles to prevent interference
