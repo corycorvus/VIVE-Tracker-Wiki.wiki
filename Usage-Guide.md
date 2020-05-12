@@ -1,3 +1,5 @@
+![VIVE Tracker 2018](https://user-images.githubusercontent.com/3579516/81639513-ff10e780-93d0-11ea-97f5-fd2e49693c2d.png)
+
 
 ## Power On
 To turn VIVE Tracker (2018) on, briefly press the Power button.
