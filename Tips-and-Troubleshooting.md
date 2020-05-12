@@ -17,3 +17,11 @@
 ## How to tell if tracking
 * SteamVR Tracker Icon Solid = Tracking
 * SteamVR Tracker Icon Flashing = Tracking Lost
+
+## Troubleshooting
+- USB host / cards
+- Bandwidth
+- SteamVR logs
+- Metal / RF interference
+- Reflection
+- Vibration
