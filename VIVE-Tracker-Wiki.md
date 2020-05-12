@@ -37,6 +37,8 @@ Welcome to the VIVE Tracker Wiki!
 
 [SteamVR Error Codes](https://developer.valvesoftware.com/wiki/SteamVR/Error_Codes)
 
+[OpenVR API Documentation](https://github.com/ValveSoftware/openvr/wiki/API-Documentation)
+
 [Triad Semiconductor SteamVR Tracking](https://www.triadsemi.com/steamvr-tracking/)
 
 ## Guides
