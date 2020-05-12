@@ -14,11 +14,11 @@
 * Create a SteamVR System Report and check the logs for advanced troubleshooting
 
 
-## Base Stations
+## SteamVR Base Stations
 * Clean base stations
 * Securely mount base stations
 * All base stations have green light
-* [Valve Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
+* [Valve SteamVR Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
 
 ## Tracker doesn't power on
 
