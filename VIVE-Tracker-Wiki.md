@@ -88,7 +88,7 @@ Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 [VIVE Tracker Dock with Side-Tightening Wheel](https://www.thingiverse.com/thing:2266132)
 
-[VIVE Controller Bracket](https://drive.google.com/file/d/1HT_n5J7Fw63IO4khV0m_PtGp7dAZ_nVh/view?usp=sharing&fbclid=IwAR1NUgVnuInJOlATUSdUjWQDcW9kDSTauP_y8lZUWDsHBRiYW_-y3VBK0bw)
+[VIVE Controller Bracket](https://github.com/corycorvus/VIVE-Tracker-Wiki/files/4613466/160927-controller-bracket-v7_id.zip)
 
 [VIVE Tracker (FBX + OBJ + ABC)](https://drive.google.com/file/d/16jQvEvci5RpaGyG6gC6rAs5i_wsQm-Z2/view?fbclid=IwAR2PJbAwhyqkeZit29YIC0vwYId2lekv4jogw7MKhJIwykgavUEgVtIutVU)
 
