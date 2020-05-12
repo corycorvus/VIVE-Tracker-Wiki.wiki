@@ -72,5 +72,3 @@ Simple ways for using the Vive Tracker with SteamVR 2.0
 Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
 
 
-## Applications
-
