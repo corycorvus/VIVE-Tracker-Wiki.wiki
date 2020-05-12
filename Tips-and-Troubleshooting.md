@@ -1,24 +1,29 @@
-## Tips
+## Tracking Tips
 * Update firmware
-* Clean base stations
-* Securely mount base stations
-* All base stations have green light
+* Space out receiver dongles to prevent interference
+* Use an external powered USB hub for multiple dongles and for fixing clean USB power supply issues
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
-* Space out receiver dongles to prevent interference
+* Reduce magnetic interference (no strong magnets or metal near trackers, see Developer Guidelines)
 * Disable nearby 2.4Ghz WiFi to prevent channel interference
 * Disable nearby bluetooth devices (2.4 to 2.4835 GHz)
 * SteamVR Settings --> Startup / Shutdown --> set "Turn off controllers after" to "Never", and set "Turn off controllers when exiting SteamVR" to "Off"
-* Use an external powered USB hub for multiple dongles and fixing clean power supply issues
 * Upgrade computer if having CPU/GPU performance issues
 * Do not use the "VIVE Tracker Role Changer" exe tool (Deprecated)
 * Create a SteamVR System Report and check the logs for advanced troubleshooting
 
-[Valve Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
+
+## Base Stations
+* Clean base stations
+* Securely mount base stations
+* All base stations have green light
+* [Valve Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
 
 ## Tracker doesn't power on
 
 ## Tracker drifts
+* See Tracking Tips
+* Check SteamVR report logs
 
 ## Tracker doesn't pair
 
