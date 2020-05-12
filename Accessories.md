@@ -6,6 +6,7 @@
 * Racket Sports Set
 * PP Gun VR+ by BeswinVR
 * SteamVR Wireless Receiver (Dongle) by Virtual Builds
+* VR Ink Stylus by Logitech
 
 ## Stores
 [VIVE](https://www.vive.com/us/accessory/)
@@ -17,3 +18,5 @@
 [BeswinVR](https://www.magp90.com/HTC-Vive-Valve-Index-c18574.html)
 
 [Virtual Builds](https://www.virtualbuilds.com/product-page/usb-wireless-receiver-dongle)
+
+[Logitech](https://www.logitech.com/en-us/promo/vr-ink.html)
