@@ -23,11 +23,8 @@
 * All base stations have green light
 * [Valve SteamVR Base Station FAQ](https://support.steampowered.com/kb_article.php?ref=7897-DHKB-9990)
 
-## Tracker doesn't power on
 
-## Tracker drifts
-* See Tracking Tips
-* Check SteamVR report logs
+## Tracker doesn't power on
 
 ## Tracker doesn't pair
 
@@ -37,9 +34,16 @@
 * Disable nearby bluetooth devices
 * Place tracker within line of sight or near dongle
 
+
 ## How to tell if tracking
 * SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Solid = Tracking
 * SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Flashing = Tracking Lost
+
+
+## Tracker drifts
+* See Tracking Tips
+* Check SteamVR report logs
+
 
 ## Base Station light blinking red
 * Hardware failure. Contact HTC Support for RMA.
