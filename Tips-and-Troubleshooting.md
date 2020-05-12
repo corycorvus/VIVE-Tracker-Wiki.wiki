@@ -1,6 +1,6 @@
 ## Tips
 * Clean base stations
-* Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures)
+* Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
 * Space out receiver dongles to prevent interference
 * Disable nearby 2.4Ghz WiFi to prevent channel interference
