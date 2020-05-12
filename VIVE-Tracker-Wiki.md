@@ -59,10 +59,12 @@ Welcome to the VIVE Tracker Wiki!
 
 [Use the VIVE Tracker without a headset](https://github.com/n1ckfg/ViveTrackerExample)
 
+[Oculus Rift & VIVE Trackers setup](https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup)
+
 ## Code
 
 [VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
-A full body tracking demo using HTC Vive and Trackers
+A full body tracking demo using HTC VIVE and Trackers
 
 [VIVE Tracker Experience Prototype](https://github.com/ViveSoftware/ViveTrackerExperiencePrototype)
 Several prototypes demonstrating different experiences using Vive Trackers
@@ -73,7 +75,7 @@ Utilities for using a Vive Tracker without HMD
 [VIVE Tracked Camera Unity](https://github.com/dariol/ViveTrackedCameraUnity)
 Unity example based on OpenVR's Tracked Camera sample code
 
-[Vive Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
+[VIVE Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
 Unity cross platform VR input
 
 [Logitech Bridge SDK](https://github.com/Logitech/logi_bridge_sdk)
@@ -81,15 +83,15 @@ Provide the SW components for a logitech VR tracked keyboard and some augmentati
 
 
 ## Videos
-[Unity SteamVR 2.0 Vive Tracker](https://youtu.be/zs6uNttLh-k)
+[Unity SteamVR 2.0 VIVE Tracker](https://youtu.be/zs6uNttLh-k)
 Simple ways for using the Vive Tracker with SteamVR 2.0
 
-[How to use Unity3D Vive Trackers POGO Pins](https://www.youtube.com/watch?v=MCiGpOSZM8A)
+[How to use Unity3D VIVE Trackers POGO Pins](https://www.youtube.com/watch?v=MCiGpOSZM8A)
 
-[How to use SteamVR HTC Vive Trackers in Unity3D](https://www.youtube.com/watch?v=HyJPNzyADck)
+[How to use SteamVR HTC VIVE Trackers in Unity3D](https://www.youtube.com/watch?v=HyJPNzyADck)
 
-[Dual Follow Focus + Dual Vive Tracker](https://youtu.be/QSVueDjI86g)
-Encoding focus for Mixed Reality using 2 follow focuses and 2 Vive Trackers
+[Dual Follow Focus + Dual VIVE Tracker](https://youtu.be/QSVueDjI86g)
+Encoding focus for Mixed Reality using 2 follow focuses and 2 VIVE Trackers
 
 
 ## 3D Models & Printing
