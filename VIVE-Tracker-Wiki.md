@@ -1,7 +1,20 @@
-![Vive Tracker](https://developer.vive.com/media/filer_public/55/9c/559c48e7-7ce6-4fc7-80e4-9554a0df834d/tracker-s01-min.png)
+![VIVE Tracker](https://user-images.githubusercontent.com/3579516/81639421-c07b2d00-93d0-11ea-9773-93e0dfb2c386.png)
+
+
+
 
 Welcome to the VIVE Tracker Wiki!
-
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
+![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png)
 
 ## TODO
 - Version differences
