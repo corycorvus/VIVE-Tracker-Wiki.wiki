@@ -46,4 +46,5 @@ complete the process.
 
 ## Maximum Trackers
 The maximum number of tracking objects that can be adopted is 
+
 11 units of VIVE Tracker, plus 2 VIVE controllers.
