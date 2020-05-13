@@ -30,6 +30,7 @@ Welcome to the VIVE Tracker Wiki!
 
 [VIVE Tracker FAQ v1.6](https://dl.vive.com/Tracker/FAQ/Tracker_FAQ_V1.6.pdf)
 
+[VIVE Cleaning Guide](https://github.com/corycorvus/VIVE-Tracker-Wiki/files/4623201/HTC_VIVE_Cleaning_Guide.pdf)
 
 ## Links
 
