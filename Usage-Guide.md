@@ -39,6 +39,10 @@ _Standby_
 
 ![SteamVR Tracker Tracking Standby](https://user-images.githubusercontent.com/3579516/81876083-b6733e80-9536-11ea-824f-b0add119133b.PNG)
 
+_Off_
+
+![SteamVR Tracker Tracking Off](https://user-images.githubusercontent.com/3579516/81876388-6052cb00-9537-11ea-8e3d-8f6a1f15a084.PNG)
+
 
 ## Firmware Update
 1. From your computer, open the SteamVR app.
