@@ -20,6 +20,11 @@ then press and hold the Power button for 10 seconds.
 * Pairing has timed out after being idle for more than 30 seconds
 * There was no user movement for 5 minutes
 
+## Checking Battery
+Hover the mouse over the SteamVR tracker icon for current battery status
+
+![SteamVR Tracker Battery](https://user-images.githubusercontent.com/3579516/81875284-c9850f00-9534-11ea-9e57-78f38ef8e206.PNG)
+
 ## Firmware Update
 1. From your computer, open the SteamVR app.
 2. Using the supplied USB cable, connect the VIVE Tracker to one of your computer’s
