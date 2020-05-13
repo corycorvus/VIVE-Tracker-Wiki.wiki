@@ -40,6 +40,13 @@
 
 [FCC](https://fccid.io/NM82PYV100)
 
+
+## FOV
+Tracker Field of View (FOV) is 270°
+
+![VIVE Tracker FOV](https://user-images.githubusercontent.com/3579516/81854170-61bdcc80-9512-11ea-8f49-af17ba0ac3f5.png)
+
+
 ## Pogo Pins
 
 | Pin No. | Type | Button | Description |
