@@ -42,19 +42,6 @@
 * Place tracker within line of sight or near dongle
 
 
-## How to tell if tracking
-* SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Solid = Tracking
-* SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Flashing = Searching / Tracking Lost
-* SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Outline = Tracking Standby
-
-_Tracking_
-
-![SteamVR Tracker Tracking_v0](https://user-images.githubusercontent.com/3579516/81875069-4b286d00-9534-11ea-9b93-e6ad687fc446.PNG)
-
-_Standby_
-
-![SteamVR Tracker Tracking Standby](https://user-images.githubusercontent.com/3579516/81876083-b6733e80-9536-11ea-824f-b0add119133b.PNG)
-
 ## Tracker drifts
 * See Tracking Tips
 * Check SteamVR report logs
