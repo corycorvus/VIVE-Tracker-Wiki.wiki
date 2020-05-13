@@ -86,3 +86,14 @@ OpenVR: X(right), Y(up), Z(backward)
 * Note: When assigned the SteamVR role "hold in hand" orientation will change
 
 ![Tracker Role Coordinate](https://user-images.githubusercontent.com/3579516/81856189-515b2100-9515-11ea-9968-53d14c40aaf4.png)
+
+
+## Base Station Versions
+
+_Base Station Version 1.0 (Both Tracker versions supported)_
+
+![base_station_01](https://user-images.githubusercontent.com/3579516/81875730-bde61800-9535-11ea-9744-f8d97b5fad18.jpg)
+
+_Base Station Version 2.0 (Tracker (2018) supported)_
+
+![base_station_02](https://user-images.githubusercontent.com/3579516/81875734-bfafdb80-9535-11ea-8255-d8ea581e8f0c.png)
