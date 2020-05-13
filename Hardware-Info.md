@@ -1,3 +1,6 @@
+![Tracker Size and Coordinates](https://user-images.githubusercontent.com/3579516/81855160-cb8aa600-9513-11ea-9330-47e0f3299ae2.png)
+
+
 
 ## Tracker Specs
 
@@ -14,6 +17,14 @@
 
 [Link](https://developer.vive.com/us/vive-tracker-for-developer/)
 
+
+
+## Tracker Size
+The overall size of the VIVE Tracker is 99.65mm * 42.27mm (height); 
+
+
+## Tracker Weight
+89g
 
 
 ## LED Status
