@@ -50,9 +50,24 @@ paired the first time, the dongle may pair with
 other equipment.
 
 To manually pair VIVE Tracker, open the SteamVR
-app, tap the down arrow, and then select Devices >
+app, open the menu, and then select Devices >
 Pair Controller. Follow the on-screen instructions to
 complete the process. 
+
+Note: You can also right click on a controller and select "Pair Controller"
+
+_SteamVR Controller Pairing via Right Click_
+
+![SteamVR Pair Controller RightClick](https://user-images.githubusercontent.com/3579516/81874601-0bad5100-9533-11ea-8537-9dd328441870.PNG)
+
+_SteamVR Pairing Menu_
+
+![SteamVR Pairing Menu](https://user-images.githubusercontent.com/3579516/81874185-3519ad00-9532-11ea-9d0a-3a5a5779fcd7.PNG)
+
+
+_SteamVR Tracker Pairing_
+
+![SteamVR Tracker Pairing Step](https://user-images.githubusercontent.com/3579516/81874196-3c40bb00-9532-11ea-9ad5-c971f3cbadcf.PNG)
 
 
 ## Maximum Trackers
