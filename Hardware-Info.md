@@ -83,3 +83,6 @@ Unity: X(right), Y(up), Z(forward)
 OpenVR: X(right), Y(up), Z(backward)
 
 * Note: There are reports of some models with a 90° yaw offset
+* Note: When assigned the SteamVR role "hold in hand" orientation will change
+
+![Tracker Role Coordinate](https://user-images.githubusercontent.com/3579516/81856189-515b2100-9515-11ea-9968-53d14c40aaf4.png)
