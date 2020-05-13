@@ -62,6 +62,10 @@ Welcome to the VIVE Tracker Wiki!
 
 [Oculus Rift & VIVE Trackers setup](https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup)
 
+[Communication Between HTC VIVE Tracker and Android via USB](http://www.brightdevelopers.com/communication-htc-vive-tracker-android/)
+
+[VIVE Tracker USB Communication Documentation](http://www.talariavr.com/blog/vive-tracker-initial-documentation/)
+
 ## Code
 
 [An example Unreal Engine Virtual Production Project](https://github.com/MiloMindbender/UE4VirtualProduction)
