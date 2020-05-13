@@ -74,3 +74,20 @@ _SteamVR Tracker Pairing_
 The maximum number of tracking objects that can be adopted is 
 
 11 units of VIVE Tracker, plus 2 VIVE controllers.
+
+## Switching Roles
+
+_Open SteamVR "Settings" > "Controllers"_
+
+![SteamVR Controller Settings](https://user-images.githubusercontent.com/3579516/81874737-62b32600-9533-11ea-8127-7d49f9932d5a.PNG)
+
+
+_Select "MANAGE VIVE TRACKERS"_
+
+![SteamVR Manage Vive Trackers](https://user-images.githubusercontent.com/3579516/81874746-66df4380-9533-11ea-954f-5eb03f69c0dd.PNG)
+
+
+_Select desired "Tracker Role"_
+
+![SteamVR Manage Vive Tracker Roles](https://user-images.githubusercontent.com/3579516/81874749-69419d80-9533-11ea-9016-242d7c96c660.PNG)
+
