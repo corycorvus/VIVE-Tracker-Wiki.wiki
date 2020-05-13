@@ -72,3 +72,14 @@ Tracker Field of View (FOV) is 270°
 | 6 | Digital Input | Menu | General purpose input pin: Internal pull up resistor to VDD, Active-low |
 
 * See Developer Guideline for more info about pogo pins and input
+
+
+## Coordinate System
+
+Vive Tracker uses the “Right-handed coordinate system”. 
+
+Unity: X(right), Y(up), Z(forward)
+
+OpenVR: X(right), Y(up), Z(backward)
+
+* Note: There are reports of some models with a 90° yaw offset
