@@ -49,6 +49,8 @@ Tracker Field of View (FOV) is 270°
 
 ## Pogo Pins
 
+![Tracker POGO pins](https://user-images.githubusercontent.com/3579516/81854532-e6104f80-9512-11ea-9093-bcde9a3781a7.png)
+
 | Pin No. | Type | Button | Description |
 | --- | --- | --- | --- |
 | 1 | Digital Output | Vibrator | General purpose output pin |
