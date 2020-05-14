@@ -25,7 +25,7 @@
 
 
 ## Tracker doesn't power on
-* Connect it to your computer using the supplied USB cable
+* Connect it to your computer using a USB data cable
 * Reset VIVE Tracker (press and hold the Power button for 10 seconds)
 
 
