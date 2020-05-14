@@ -34,7 +34,7 @@ The overall size of the VIVE Tracker is 99.65mm * 42.27mm (height);
 | Green | Normal Mode |
 | Blink Red | Low Battery |
 | Blink Blue | Pairing Mode |
-| Blue | Connected|
+| Blue | Not Connected|
 | Orange | Charging Mode |
 | White | Full Charge (Off) |
 
