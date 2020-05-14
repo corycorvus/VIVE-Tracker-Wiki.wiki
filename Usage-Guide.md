@@ -30,6 +30,10 @@ Hover the mouse over the SteamVR tracker icon for current battery status
 ![SteamVR Tracker Battery](https://user-images.githubusercontent.com/3579516/81875284-c9850f00-9534-11ea-9e57-78f38ef8e206.PNG)
 
 
+## Tracking method
+Trackers can be used via wired (micro-usb) or wireless (usb-dongle included). 
+
+
 ## How to tell if tracking
 * SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Solid = Tracking
 * SteamVR Tracker Icon ![Tracker Icon](https://user-images.githubusercontent.com/3579516/81639386-a4778b80-93d0-11ea-9a6f-4697a7cafdec.png) Flashing = Searching / Tracking Lost
