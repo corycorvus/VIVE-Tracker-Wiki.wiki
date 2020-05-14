@@ -1,5 +1,13 @@
 ## Frequently Asked Questions
 
+  - [Frequently Asked Questions](#frequently-asked-questions)
+    - [What do I need to get started with VIVE trackers?](#what-do-i-need-to-get-started-with-vive-trackers)
+    - [Do I need a VR headset or controllers to use the VIVE trackers?](#do-i-need-a-vr-headset-or-controllers-to-use-the-vive-trackers)
+    - [Will Base Station 1.0 work with VIVE Tracker (2018)?](#will-base-station-10-work-with-vive-tracker-2018)
+    - [Do I need a base station?](#do-i-need-a-base-station)
+    - [How many base stations do I need?](#how-many-base-stations-do-i-need)
+
+
 ### What do I need to get started with VIVE trackers?
 
 At a minimum you will need:
