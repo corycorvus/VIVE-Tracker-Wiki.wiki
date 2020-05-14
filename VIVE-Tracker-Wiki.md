@@ -50,21 +50,21 @@ Welcome to the VIVE Tracker Wiki!
 
 [Getting started with the HTC VIVE Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
 
-[How to use VIVE Trackers without VIVE headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
-
 [How to manage VIVE Tracker Roles using VIU](https://forum.vive.com/topic/5849-how-to-manage-your-trackers/)
 
 [SteamVR Dongle Flashing Guide](https://github.com/ykeara/SteamVR-Dongle-Flash)
 
 [DIY VIVE Tracker Battery Guide](https://github.com/ykeara/hardware_vivetrackerbattery)
 
-[Use the VIVE Tracker without a headset](https://github.com/n1ckfg/ViveTrackerExample)
-
 [Oculus Rift & VIVE Trackers setup](https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup)
 
 [Communication Between HTC VIVE Tracker and Android via USB](http://www.brightdevelopers.com/communication-htc-vive-tracker-android/)
 
 [VIVE Tracker USB Communication Documentation](http://www.talariavr.com/blog/vive-tracker-initial-documentation/)
+
+[Use the VIVE Tracker without a headset](https://github.com/n1ckfg/ViveTrackerExample)
+
+[How to use VIVE Trackers without VIVE headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
 
 ## Code
 
@@ -85,7 +85,7 @@ Utilities for using a Vive Tracker without HMD
 Unity example based on OpenVR's Tracked Camera sample code
 
 [VIVE Input Utility](https://github.com/ViveSoftware/ViveInputUtility-Unity)
-Unity cross platform VR input
+Unity cross platform VR input. Can assign tracker roles based on device ID.
 
 [Logitech Bridge SDK](https://github.com/Logitech/logi_bridge_sdk)
 Provide the SW components for a logitech VR tracked keyboard and some augmentation features.
