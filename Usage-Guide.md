@@ -10,6 +10,8 @@ To turn VIVE Tracker (2018) on, briefly press the Power button.
 
 ## Power Off
 To turn VIVE Tracker off, press the Power button for 5 seconds.
+or
+Exit SteamVR to automatically power off all controllers and trackers.
 
 ## Reset
 To reset a VIVE Tracker, connect it to your computer using a USB data cable, and
