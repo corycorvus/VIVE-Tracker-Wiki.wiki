@@ -79,12 +79,6 @@ _SteamVR Tracker Pairing_
 ![SteamVR Tracker Pairing Step](https://user-images.githubusercontent.com/3579516/81874196-3c40bb00-9532-11ea-9ad5-c971f3cbadcf.PNG)
 
 
-## Maximum Trackers
-
-Officially: 11 VIVE Trackers, plus 2 VIVE controllers
-
-Unofficially: More than 11 Trackers is possible. More than 15 will likely have interference issues, more than 30-50 will have extreme interference issues.
-
 ## Switching Roles
 
 _Open SteamVR "Settings" > "Controllers"_
