@@ -48,6 +48,7 @@ _Off_
 1. Turn on the headset and pair the 2 controllers.
 2. Connect the dongle to your computer.
 3. Turn on VIVE Tracker to start the pairing process automatically.
+Note: Press the Power button for 3 seconds to re-enter pairing mode (blue blinking status led)
 
 Warning: If VIVE Tracker cannot be automatically
 paired the first time, the dongle may pair with
