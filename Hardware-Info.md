@@ -58,6 +58,15 @@ Tracker Field of View (FOV) is 270°
 ![VIVE Tracker FOV](https://user-images.githubusercontent.com/3579516/81854170-61bdcc80-9512-11ea-8f49-af17ba0ac3f5.png)
 
 
+## Maximum Trackers
+
+Officially: 11 VIVE Trackers, plus 2 VIVE controllers
+
+Unofficially: 62 (64 - base stations - HMD = MAX)
+
+Note: More than 15 will likely have interference issues, more than 30-50 will have extreme interference issues.
+
+
 ## Pogo Pins
 
 ![Tracker POGO pins](https://user-images.githubusercontent.com/3579516/81854532-e6104f80-9512-11ea-9093-bcde9a3781a7.png)
