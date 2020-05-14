@@ -6,6 +6,7 @@
     - [Will Base Station 1.0 work with VIVE Tracker (2018)?](#will-base-station-10-work-with-vive-tracker-2018)
     - [Do I need a base station?](#do-i-need-a-base-station)
     - [How many base stations do I need?](#how-many-base-stations-do-i-need)
+    - [What is the Tracker accuracy?](#what-is-the-tracker-accuracy)
 
 
 ### What do I need to get started with VIVE trackers?
