@@ -12,6 +12,7 @@
   - [Base Station light blinking red](#base-station-light-blinking-red)
   - [Unpair all SteamVR devices](#unpair-all-steamvr-devices)
   - [Tracker is rotated 90°](#tracker-is-rotated-90)
+  - [Copying chaperone room setup](#copying-chaperone-room-setup)
 
 
 ## Tracking Tips
@@ -73,3 +74,9 @@
 
 ## Tracker is rotated 90°
 When assigned the SteamVR role "hold in hand" orientation will change 90°. To change roles see [Switching Roles](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Usage-Guide#switching-roles)
+
+## Copying chaperone room setup
+
+The room setup data is stored in the "chaperone_info.vrchap" file found in "C:\Program Files (x86)\Steam\config" and can be backed up or copied to another PC.
+
+[SteamVR "chaperone_info.vrchap" documentation](https://developer.valvesoftware.com/wiki/SteamVR/chaperone_info.vrchap)
