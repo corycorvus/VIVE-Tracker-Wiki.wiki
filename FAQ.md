@@ -17,6 +17,8 @@ No. SteamVR is built to be used with a headset but there is a guide available to
 [SteamVR Tracking without an HMD](http://help.triadsemi.com/en/articles/836917-steamvr-tracking-without-an-hmd)
 
 ### Will Base Station 1.0 work with VIVE Tracker (2018)?
+
 No. See [Tracker Specs](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#tracker-specs) for compatibility. 
+
 [Base Station Versions](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#base-station-versions)
 
