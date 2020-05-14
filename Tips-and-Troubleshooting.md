@@ -17,7 +17,7 @@
 * Update firmware
 * Space out receiver dongles to prevent interference
 * Add base stations (Up to 4 total with Base Station version 2.0) to prevent tracking occlusion
-* Use a good dedicated USB controller or external powered USB hub for solving bandwidth issues and clean USB power supply issues
+* Use a good dedicated USB controller or external powered USB hub for solving bandwidth issues and clean USB power supply issues. USB cards with Multiple Transaction Translator (MTT) have the best performance.
 * Remove or cover reflective surfaces (glass, mirrors, TVs, screens, framed pictures, laminate flooring)
 * Reduce IR interference sources (direct sunlight, Leap Motion, Kinect, etc.)
 * Reduce magnetic interference (no strong magnets or metal near trackers, see Developer Guidelines)
