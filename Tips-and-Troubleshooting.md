@@ -11,6 +11,7 @@
   - [Tracker drifts](#tracker-drifts)
   - [Base Station light blinking red](#base-station-light-blinking-red)
   - [Unpair all SteamVR devices](#unpair-all-steamvr-devices)
+  - [Tracker is rotated 90°](#tracker-is-rotated-90)
 
 
 ## Tracking Tips
@@ -69,3 +70,6 @@
 4. Once finished, the console window will display two identifiers as confirmation.
 5. Close the console and restart SteamVR.
 
+
+## Tracker is rotated 90°
+When assigned the SteamVR role "hold in hand" orientation will change 90°. To change roles see [Switching Roles](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Usage-Guide#switching-roles)
