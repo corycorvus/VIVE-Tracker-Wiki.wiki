@@ -40,3 +40,8 @@ One base station is required at minimum. Two is recommended for stable tracking 
 Base Station 1.0 supports up to 2 total.
 
 Base Station 2.0 supports up to 4 total.
+
+
+### What is the Tracker accuracy?
+
+SteamVR tracking provides sub-millimeter accuracy. See [Tips and Troubleshooting](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Tips-and-Troubleshooting) for suggestions on improving tracking quality.
