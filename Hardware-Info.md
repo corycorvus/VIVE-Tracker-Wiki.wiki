@@ -92,8 +92,12 @@ OpenVR: X(right), Y(up), Z(backward)
 
 _Base Station Version 1.0 (Both Tracker versions supported)_
 
+Max: 2 stations
+
 ![base_station_01](https://user-images.githubusercontent.com/3579516/81875730-bde61800-9535-11ea-9744-f8d97b5fad18.jpg)
 
 _Base Station Version 2.0 (Tracker (2018) supported)_
+
+Max: 4 stations
 
 ![base_station_02](https://user-images.githubusercontent.com/3579516/81875734-bfafdb80-9535-11ea-8255-d8ea581e8f0c.png)
