@@ -1,3 +1,17 @@
+# Usage Guide
+
+- [Usage Guide](#usage-guide)
+  - [Power On](#power-on)
+  - [Power Off](#power-off)
+  - [Auto Power Off](#auto-power-off)
+  - [Reset](#reset)
+  - [Checking Battery](#checking-battery)
+  - [Tracking method](#tracking-method)
+  - [How to tell if tracking](#how-to-tell-if-tracking)
+  - [Dongle Pairing](#dongle-pairing)
+  - [Switching Roles](#switching-roles)
+  - [Firmware Update](#firmware-update)
+
 
 ![tracker features](https://user-images.githubusercontent.com/3579516/81723742-28b12980-9438-11ea-94af-42eacc400a17.jpg)
 
