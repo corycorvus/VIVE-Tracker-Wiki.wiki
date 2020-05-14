@@ -1,3 +1,19 @@
+# Hardware Info
+
+- [Hardware Info](#hardware-info)
+  - [Tracker Specs](#tracker-specs)
+  - [Tracker Size](#tracker-size)
+  - [Tracker Weight](#tracker-weight)
+  - [LED Status](#led-status)
+  - [IR Frequency](#ir-frequency)
+  - [RF / BT Frequency](#rf--bt-frequency)
+  - [FOV](#fov)
+  - [Maximum Trackers](#maximum-trackers)
+  - [Pogo Pins](#pogo-pins)
+  - [Coordinate System](#coordinate-system)
+  - [Base Station Versions](#base-station-versions)
+
+
 ![Tracker Size and Coordinates](https://user-images.githubusercontent.com/3579516/81855160-cb8aa600-9513-11ea-9330-47e0f3299ae2.png)
 
 
