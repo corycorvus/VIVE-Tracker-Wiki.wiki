@@ -60,8 +60,6 @@ VRChat
 
 ## List of VR Apps
 
-IKinema Orion
-
 Liv
 
 Natural Locomotion
