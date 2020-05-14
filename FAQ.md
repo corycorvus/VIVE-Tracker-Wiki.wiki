@@ -22,3 +22,11 @@ No. See [Tracker Specs](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Har
 
 [Base Station Versions](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#base-station-versions)
 
+
+### How many base stations do I need?
+
+Additional base stations improve tracking quality.
+
+Base Station 1.0 supports up to 2 total.
+
+Base Station 2.0 supports up to 4 total.
