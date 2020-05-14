@@ -4,7 +4,7 @@
 
 At a minimum you will need:
 
-1 Base Station
+1 Base Station (2 or more recommended)
 
 1 VIVE Tracker & USB dongle (A dongle is included with the Tracker)
 
@@ -22,10 +22,12 @@ No. See [Tracker Specs](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Har
 
 [Base Station Versions](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#base-station-versions)
 
+### Do I need a base station?
+Yes, VIVE Trackers only work with SteamVR tracking technology and base stations are required.
 
 ### How many base stations do I need?
 
-Additional base stations improve tracking quality.
+One base station is required at minimum. Two is recommended for stable tracking and increased range. Additional base stations improve tracking quality.
 
 Base Station 1.0 supports up to 2 total.
 
