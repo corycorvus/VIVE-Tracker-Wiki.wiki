@@ -1,5 +1,17 @@
 ![VIVE Tracker 2018](https://user-images.githubusercontent.com/3579516/81639513-ff10e780-93d0-11ea-97f5-fd2e49693c2d.png)
 
+# Tips and Troubleshooting
+
+- [Tips and Troubleshooting](#tips-and-troubleshooting)
+  - [Tracking Tips](#tracking-tips)
+  - [SteamVR Base Stations](#steamvr-base-stations)
+  - [Tracker doesn't power on](#tracker-doesnt-power-on)
+  - [Tracker doesn't pair](#tracker-doesnt-pair)
+  - [Wireless pairing tips](#wireless-pairing-tips)
+  - [Tracker drifts](#tracker-drifts)
+  - [Base Station light blinking red](#base-station-light-blinking-red)
+  - [Unpair all SteamVR devices](#unpair-all-steamvr-devices)
+
 
 ## Tracking Tips
 * Update firmware
