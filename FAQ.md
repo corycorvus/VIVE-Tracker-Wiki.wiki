@@ -1,0 +1,18 @@
+## Frequently Asked Questions
+
+### What do I need to get started with VIVE trackers?
+
+At a minimum you will need:
+
+1 Base Station
+
+1 VIVE Tracker & USB dongle (A dongle is included with the Tracker)
+
+PC or Laptop
+
+### Do I need a VR headset or controllers to use the VIVE trackers?
+
+No. SteamVR is built to be used with a headset but there is a guide available to use SteamVR tracking without a headset.
+
+[SteamVR Tracking without an HMD](http://help.triadsemi.com/en/articles/836917-steamvr-tracking-without-an-hmd)
+
