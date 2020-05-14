@@ -44,26 +44,6 @@ _Off_
 ![SteamVR Tracker Tracking Off](https://user-images.githubusercontent.com/3579516/81876388-6052cb00-9537-11ea-8e3d-8f6a1f15a084.PNG)
 
 
-## Firmware Update
-1. From your computer, open the SteamVR app.
-2. Using a USB data cable, connect the VIVE Tracker to one of your computer’s
-USB ports. The firmware update will start automatically once a tracker is detected by SteamVR.
-3. When the update is complete, click Done.
-
-Warning: Do not unplug the micro-USB cable any time before the firmware update is
-complete. Doing so could result in a firmware error.
-
-
-_Tracker has update available_
-
-![SteamVR Tracker Update](https://user-images.githubusercontent.com/3579516/81873898-8c6b4d80-9531-11ea-9ecc-413c58587146.PNG)
-
-
-_Tracker update progress_
-
-![SteamVR Tracker Update Progress](https://user-images.githubusercontent.com/3579516/81873909-91c89800-9531-11ea-8f99-95b404f1a652.PNG)
-
-
 ## Dongle Pairing
 1. Turn on the headset and pair the 2 controllers.
 2. Connect the dongle to your computer.
@@ -116,3 +96,22 @@ _Select desired "Tracker Role"_
 
 ![SteamVR Manage Vive Tracker Roles](https://user-images.githubusercontent.com/3579516/81874749-69419d80-9533-11ea-9016-242d7c96c660.PNG)
 
+
+## Firmware Update
+1. From your computer, open the SteamVR app.
+2. Using a USB data cable, connect the VIVE Tracker to one of your computer’s
+USB ports. The firmware update will start automatically once a tracker is detected by SteamVR.
+3. When the update is complete, click Done.
+
+Warning: Do not unplug the micro-USB cable any time before the firmware update is
+complete. Doing so could result in a firmware error.
+
+
+_Tracker has update available_
+
+![SteamVR Tracker Update](https://user-images.githubusercontent.com/3579516/81873898-8c6b4d80-9531-11ea-9ecc-413c58587146.PNG)
+
+
+_Tracker update progress_
+
+![SteamVR Tracker Update Progress](https://user-images.githubusercontent.com/3579516/81873909-91c89800-9531-11ea-8f99-95b404f1a652.PNG)
