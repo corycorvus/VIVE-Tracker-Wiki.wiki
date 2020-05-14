@@ -12,7 +12,7 @@ To turn VIVE Tracker (2018) on, briefly press the Power button.
 To turn VIVE Tracker off, press the Power button for 5 seconds.
 
 ## Reset
-To reset a VIVE Tracker, connect it to your computer using the supplied USB cable, and
+To reset a VIVE Tracker, connect it to your computer using a USB data cable, and
 then press and hold the Power button for 10 seconds.
 
 ## Auto Power Off
@@ -46,7 +46,7 @@ _Off_
 
 ## Firmware Update
 1. From your computer, open the SteamVR app.
-2. Using the supplied USB cable, connect the VIVE Tracker to one of your computer’s
+2. Using a USB data cable, connect the VIVE Tracker to one of your computer’s
 USB ports. The firmware update will start automatically once a tracker is detected by SteamVR.
 3. When the update is complete, click Done.
 
@@ -95,9 +95,10 @@ _SteamVR Tracker Pairing_
 
 
 ## Maximum Trackers
-The maximum number of tracking objects that can be adopted is 
 
-11 units of VIVE Tracker, plus 2 VIVE controllers.
+Officially: 11 VIVE Trackers, plus 2 VIVE controllers
+
+Unofficially: More than 11 Trackers is possible. More than 15 will likely have interference issues, more than 30-50 will have extreme interference issues.
 
 ## Switching Roles
 
