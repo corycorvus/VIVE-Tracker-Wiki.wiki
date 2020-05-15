@@ -33,7 +33,7 @@ Edit the file "steamvr.vrsettings", make changes/additions below, save the file.
 
     C:\Program Files (x86)\Steam\config
 
-**steamvr.vrsettings**
+**steamvr.vrsettings** "steamvr" section
 
       "requireHmd" : false,
       "forcedDriver" : "null",
