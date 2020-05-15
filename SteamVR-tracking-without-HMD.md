@@ -70,8 +70,8 @@ Note: Use a small piece of wire or a bent paperclip.
 
 [Pogo pin diagram](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#pogo-pins)
 
-![Pogo1](https://user-images.githubusercontent.com/3579516/82005986-a5e8c400-961b-11ea-8e00-ef963e1ade6c.jpg) ![Pogo2](https://user-images.githubusercontent.com/3579516/82005990-a84b1e00-961b-11ea-9124-b4291a47ea4c.jpg)
-
+![pogo1](https://user-images.githubusercontent.com/3579516/82006421-9e75ea80-961c-11ea-8943-7889b24d93f9.jpg)
+ ![pogo2](https://user-images.githubusercontent.com/3579516/82006370-7dad9500-961c-11ea-8596-6a4b53c39a46.jpg)
 
 ### 6. Complete Room Setup
 Finish the room setup process. 
