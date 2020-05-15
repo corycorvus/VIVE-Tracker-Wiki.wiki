@@ -1,11 +1,11 @@
-* TrackStrap by Rebuff Reality
-* TrackBelt by Rebuff Reality
-* Tracker Powerbank by Rebuff Reality
-* Hyper Blaster by Hyperkin
-* GelShell Silicone Skin by Hyperkin
-* Racket Sports Set
-* SteamVR Wireless Receiver (Dongle) by Virtual Builds
-* VR Ink Stylus by Logitech
+* [TrackStrap by Rebuff Reality](https://www.vive.com/us/VR-rebuff-reality-trackstrap-trackbelt/)
+* [TrackBelt by Rebuff Reality](https://www.vive.com/us/VR-rebuff-reality-trackstrap-trackbelt/)
+* [Tracker Powerbank by Rebuff Reality](https://rebuffreality.com/collections/vive-products/products/tracker-power-bank)
+* [Hyper Blaster by Hyperkin](https://hyperkinlab.com/hyper-blaster-for-htc-vive-tracker-hyperkin/)
+* [GelShell Silicone Skin by Hyperkin](https://hyperkinlab.com/gelshell-silicone-skin-for-htc-vive-tracker-hyperkin/)
+* [Racket Sports Set](https://www.vive.com/us/VR-racket-sports-set-with-tracker/)
+* [SteamVR Wireless Receiver (Dongle) by Virtual Builds](https://www.virtualbuilds.com/product-page/usb-wireless-receiver-dongle)
+* [VR Ink Stylus by Logitech](https://www.logitech.com/en-us/promo/vr-ink.html)
 
 ## Stores
 [VIVE](https://www.vive.com/us/accessory/)
