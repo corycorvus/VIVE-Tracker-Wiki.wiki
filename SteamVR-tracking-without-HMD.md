@@ -57,8 +57,13 @@ Edit the file "steamvr.vrsettings", make changes/additions below, save the file.
 ![SteamVR Manage Vive Trackers_crop](https://user-images.githubusercontent.com/3579516/82005146-7d5fca80-9619-11ea-8def-55eb200c61c3.png)
 
 ### 4. Start SteamVR Room Setup
+Note: Choose "Room-Scale"
+
+![room setup](https://user-images.githubusercontent.com/3579516/82005209-a2ecd400-9619-11ea-9890-54f465ee1c90.PNG)
 
 ### 5. Connect pogo pins 2+4 
+Note: This step is required if using a VIVE tracker instead of a controller
+
 Connect the pogo pins 2+4 (ground + trigger) to activate trigger
 
 Note: Use a small piece of wire or a bent paperclip
@@ -66,3 +71,8 @@ Note: Use a small piece of wire or a bent paperclip
 [Pogo pin diagram](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#pogo-pins)
 
 ### 6. Complete Room Setup
+Finish the room setup process. 
+
+Note: If using a tracker then connect the pins whenever it asks you to pull the trigger.
+
+Note: When drawing room boundaries, choose "Advanced" and use trigger/pogo when tracker is placed in each corner of the tracking space. 
