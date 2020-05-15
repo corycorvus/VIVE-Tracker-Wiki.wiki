@@ -30,6 +30,10 @@
 * Do not use the "VIVE Tracker Role Changer" exe tool (Deprecated)
 * Create a SteamVR System Report and check the logs for advanced troubleshooting
 
+Note: Open the Web Console when SteamVR is running to view logs.
+
+    localhost:27062/console/index.html
+
 
 ## SteamVR Base Stations
 * [Clean base stations](https://www.vive.com/us/support/vive-pro/category_howto/cleaning-the-base-stations.html)
