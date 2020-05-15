@@ -98,6 +98,9 @@ Unity cross platform VR input. Can assign tracker roles based on device ID.
 [Logitech Bridge SDK](https://github.com/Logitech/logi_bridge_sdk)
 Provide the SW components for a logitech VR tracked keyboard and some augmentation features.
 
+[OpenVR Advanced Settings](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings)
+Multi function tool. Useful for modifying chaperone play space and changing forward orientation.
+
 
 ## Videos
 [Unity SteamVR 2.0 VIVE Tracker](https://youtu.be/zs6uNttLh-k)
