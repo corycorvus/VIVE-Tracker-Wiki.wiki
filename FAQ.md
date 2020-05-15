@@ -23,7 +23,7 @@ PC or Laptop
 
 No. SteamVR is built to be used with a headset but there is a guide available to use SteamVR tracking without a headset.
 
-[SteamVR Tracking without an HMD](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/SteamVR-tracking-without-HMD
+[SteamVR Tracking without an HMD](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/SteamVR-tracking-without-HMD)
 
 ### Will Base Station 1.0 work with VIVE Tracker (2018)?
 
