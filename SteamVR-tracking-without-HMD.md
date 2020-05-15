@@ -56,5 +56,6 @@ Edit the file "steamvr.vrsettings", make changes/additions below, save the file.
 ### 5. Connect pogo pins 2+4 
 Connect the pogo pins 2+4 (ground + trigger) to activate trigger
 Note: use a small piece of wire or a bent paperclip
+[Pogo pin diagram](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Hardware-Info#pogo-pins)
 
 ### 6. Complete Room Setup
