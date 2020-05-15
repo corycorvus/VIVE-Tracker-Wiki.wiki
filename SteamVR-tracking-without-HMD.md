@@ -54,6 +54,8 @@ Edit the file "steamvr.vrsettings", make changes/additions below, save the file.
 ### 3. Switch role to "Held in Hand"
 [Switching role steps](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Usage-Guide#switching-roles) 
 
+Note: Due to a current limitation it is only possible to send input via pogo pins when tracker role is set to "Held in Hand".
+
 ![SteamVR Manage Vive Trackers_crop](https://user-images.githubusercontent.com/3579516/82005146-7d5fca80-9619-11ea-8def-55eb200c61c3.png)
 
 ### 4. Start SteamVR Room Setup
@@ -79,3 +81,5 @@ Finish the room setup process.
 Note: If using a tracker then connect the pins whenever it asks you to pull the trigger.
 
 Note: When drawing room boundaries, choose "Advanced" and use trigger/pogo when tracker is placed in each corner of the tracking space. 
+
+Note: If tracker orientation is off by 90° change tracker role to anything other than "Held in Hand".
