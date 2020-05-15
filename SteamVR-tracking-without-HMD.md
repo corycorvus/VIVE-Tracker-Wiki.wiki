@@ -44,12 +44,17 @@ Edit the file "steamvr.vrsettings", make changes/additions below, save the file.
 ## SteamVR Room Setup without an HMD
 
 ### 1. Start SteamVR
+![SteamVR null driver](https://user-images.githubusercontent.com/3579516/82004928-e8f56800-9618-11ea-924e-65a517b56985.PNG)
 
 ### 2. Pair tracker
 [Tracker pairing steps](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Usage-Guide#dongle-pairing)
 
+![SteamVR null driver with tracker](https://user-images.githubusercontent.com/3579516/82004937-eeeb4900-9618-11ea-8947-5d22115e432b.PNG)
+
 ### 3. Switch role to "Held in Hand"
 [Switching role steps](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Usage-Guide#switching-roles) 
+
+![SteamVR Manage Vive Trackers_crop](https://user-images.githubusercontent.com/3579516/82005146-7d5fca80-9619-11ea-8def-55eb200c61c3.png)
 
 ### 4. Start SteamVR Room Setup
 
