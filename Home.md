@@ -56,7 +56,7 @@ Welcome to the VIVE Tracker Wiki!
 
 ## Guides
 
-[SteamVR Tracking without an HMD](http://help.triadsemi.com/en/articles/836917-steamvr-tracking-without-an-hmd)
+[SteamVR Tracking without an HMD](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/SteamVR-tracking-without-HMD)
 
 [Getting started with the HTC VIVE Tracker (Pose + Input via Pogo pins) in Unreal Engine 4.24](https://forum.vive.com/topic/8133-getting-started-with-the-htc-vive-tracker-pose-input-via-pogo-pins-in-unreal-engine-424/)
 
@@ -71,10 +71,6 @@ Welcome to the VIVE Tracker Wiki!
 [Communication Between HTC VIVE Tracker and Android via USB](http://www.brightdevelopers.com/communication-htc-vive-tracker-android/)
 
 [VIVE Tracker USB Communication Documentation](http://www.talariavr.com/blog/vive-tracker-initial-documentation/)
-
-[Use the VIVE Tracker without a headset](https://github.com/n1ckfg/ViveTrackerExample)
-
-[How to use VIVE Trackers without VIVE headset](https://skarredghost.com/2017/03/29/how-to-use-vive-trackers-without-vive-headset/)
 
 ## Code
 
