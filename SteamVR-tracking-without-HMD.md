@@ -4,7 +4,7 @@
   - [SteamVR Room Setup without an HMD](#steamvr-room-setup-without-an-hmd)
     - [1. Start SteamVR](#1-start-steamvr)
     - [2. Pair tracker](#2-pair-tracker)
-    - [3. Switch role to "Held in Hand"](#3-switch-role---held-in-hand)
+    - [3. Switch role to "Held in Hand"](#3-switch-role-to-held-in-hand)
     - [4. Start SteamVR Room Setup](#4-start-steamvr-room-setup)
     - [5. Connect pogo pins 2+4 ](#5-connect-pogo-pins-24-)
     - [6. Complete Room Setup](#6-complete-room-setup)
