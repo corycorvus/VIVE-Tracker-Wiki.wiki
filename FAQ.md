@@ -49,3 +49,11 @@ Base Station 2.0 supports up to 4 total.
 ### What is the Tracker accuracy?
 
 SteamVR tracking provides sub-millimeter accuracy. See [Tips and Troubleshooting](https://github.com/corycorvus/VIVE-Tracker-Wiki/wiki/Tips-and-Troubleshooting) for suggestions on improving tracking quality.
+
+### Do I need to use the USB dongle?
+
+No, you can use a USB cable.
+
+Note:If not using controllers then 2 trackers can connect to the HMD
+
+![tracker dongle](https://user-images.githubusercontent.com/3579516/82114844-ee83a880-9713-11ea-8baa-b629c6e1361e.jpg)
