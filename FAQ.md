@@ -1,5 +1,8 @@
 ## Frequently Asked Questions
 
+![tracker contents](https://user-images.githubusercontent.com/3579516/82114684-22aa9980-9713-11ea-9400-b9e497ed7236.png)
+
+
   - [Frequently Asked Questions](#frequently-asked-questions)
     - [What do I need to get started with VIVE trackers?](#what-do-i-need-to-get-started-with-vive-trackers)
     - [Do I need a VR headset or controllers to use the VIVE trackers?](#do-i-need-a-vr-headset-or-controllers-to-use-the-vive-trackers)
