@@ -104,12 +104,14 @@ Multi function tool. Useful for modifying chaperone play space and changing forw
 
 ## Videos
 
-[Testing the Vive Tracker + UE4 Virtual Camera](https://www.youtube.com/watch?v=M2qhJbBEsiY)
+[Testing the VIVE Tracker + UE4 Virtual Camera](https://www.youtube.com/watch?v=M2qhJbBEsiY)
 
-[Setting Up a Virtual Camera | Vive Pro + UE4](https://www.youtube.com/watch?v=Xu6o8ePeFs4)
+[Setting Up a Virtual Camera | VIVE Pro + UE4](https://www.youtube.com/watch?v=Xu6o8ePeFs4)
 
 [Dual Follow Focus + Dual VIVE Tracker](https://youtu.be/QSVueDjI86g)
 Encoding focus for Mixed Reality using 2 follow focuses and 2 VIVE Trackers
+
+[How To Use HTC VIVE Tracker Without HMD For Unreal Engine](https://www.youtube.com/watch?v=LiV8RhzvUHI)
 
 [Unity SteamVR 2.0 VIVE Tracker](https://youtu.be/zs6uNttLh-k)
 Simple ways for using the Vive Tracker with SteamVR 2.0
