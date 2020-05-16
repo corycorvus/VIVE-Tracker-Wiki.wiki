@@ -17,6 +17,7 @@
 
 ## Tracking Tips
 * Update firmware
+* Keep the dongle at least 45 cm (18 in) away from the computer
 * Space out receiver dongles to prevent interference
 * Add base stations (Up to 4 total with Base Station version 2.0) to prevent tracking occlusion
 * Use a good dedicated USB controller or external powered USB hub for solving bandwidth issues and clean USB power supply issues. USB cards with Multiple Transaction Translator (MTT) have the best performance.
@@ -29,6 +30,7 @@
 * Upgrade computer if having CPU/GPU performance issues
 * Do not use the "VIVE Tracker Role Changer" exe tool (Deprecated)
 * Create a SteamVR System Report and check the logs for advanced troubleshooting
+
 
 Note: Open the Web Console when SteamVR is running to view logs.
 
