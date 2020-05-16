@@ -83,8 +83,7 @@ Welcome to the VIVE Tracker Wiki!
 [VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
 A full body tracking demo using HTC VIVE and Trackers
 
-[VIVE Tracker Experience Prototype](https://github.com/ViveSoftware/ViveTrackerExperiencePrototype)
-Several prototypes demonstrating different experiences using Vive Trackers
+[VIVE Tracker Experience Prototypes](https://github.com/ViveSoftware/ViveTrackerExperiencePrototype)
 
 [VIVE Tracker Utilities](https://github.com/sergiobd/ViveTrackerUtilities)
 Utilities for using a Vive Tracker without HMD
