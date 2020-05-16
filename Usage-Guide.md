@@ -71,6 +71,8 @@ _Off_
 3. Turn on VIVE Tracker to start the pairing process automatically.
 Note: Press the Power button for 3 seconds to re-enter pairing mode (blue blinking status led)
 
+![dongle connection](https://user-images.githubusercontent.com/3579516/82114638-cb0c2e00-9712-11ea-9ec6-6c22955409f8.png)
+
 Warning: If VIVE Tracker cannot be automatically
 paired the first time, the dongle may pair with
 other equipment.
