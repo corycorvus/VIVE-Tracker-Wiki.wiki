@@ -38,3 +38,8 @@
 [UE 4.24 VIVE Camera Rig Project](https://hsen.co/Home/2020/06/08/vive-cam-rig-4-24/)
 
 [An example Unreal Engine Virtual Production Project](https://github.com/MiloMindbender/UE4VirtualProduction)
+
+
+![Tracker Frame Delay Blueprint](https://user-images.githubusercontent.com/3579516/84323937-97af9a00-ab2c-11ea-9e19-c08a593a5457.jpg)
+_Tracker Frame Delay Blueprint_
+
