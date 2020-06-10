@@ -14,6 +14,12 @@
 
 [How To Make A Mixed Reality Video And Livestream From Two Realities](https://uploadvr.com/make-mixed-reality-video-livestream-two-realities/)
 
+## Virtual Production Guides
+
+[Using Virtual Cameras In GameDev & Filmmaking](https://80.lv/articles/using-virtual-cameras-in-gamedev-filmmaking/)
+
+[UE Virtual Camera Plugin](https://docs.unrealengine.com/en-US/Engine/Plugins/VirtualCameraPlugin/index.html)
+
 ### Videos
 
 [Virtual Production Intro](https://www.youtube.com/watch?v=i8Re7HPwh5Q)
