@@ -2,6 +2,18 @@
 
 ![tracker attach camera](https://user-images.githubusercontent.com/3579516/82114770-88972100-9713-11ea-9abc-664a4c482d93.png)
 
+### Mixed Reality Guides
+
+[About “Mixed Reality” (and a how-to part 1)](https://medium.com/@dariony/about-mixed-reality-and-a-how-to-part-1-28387e792a4)
+
+[Mixed Reality Videos Steam Discussion](https://steamcommunity.com/app/358720/discussions/0/405694031549662100/)
+
+[How to Create Mixed Reality Videos for the Vive - with Two Controllers](http://secondreality.co.uk/blog/how-to-create-mixed-reality-videos-for-the-vive-with-two-controllers/)
+
+[How To Mixed Reality](http://northwaygames.com/how-to-mixed-reality/)
+
+[How To Make A Mixed Reality Video And Livestream From Two Realities](https://uploadvr.com/make-mixed-reality-video-livestream-two-realities/)
+
 ### Videos
 
 [Virtual Production Intro](https://www.youtube.com/watch?v=i8Re7HPwh5Q)
