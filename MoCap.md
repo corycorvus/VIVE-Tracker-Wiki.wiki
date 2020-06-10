@@ -2,7 +2,7 @@
 
 _Image Credit: Croteam_
 
-## MoCap
+## MoCap Tools
 
 [VIVE IK Demo](https://github.com/ViveSoftware/vive_ik_demo)
 
