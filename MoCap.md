@@ -4,3 +4,15 @@
 
 _Image Credit: Croteam_
 
+
+
+[VIVE IK Demo](https://github.com/ViveSoftware/vive_ik_demo)
+
+[Brekel OpenVR Recorder](https://brekel.com/openvr-recorder/)
+
+[UE Vive Mocap Kit Asset](https://www.unrealengine.com/marketplace/en-US/product/vive-mocap-kit)
+
+[Unity VR MoCap Asset](https://assetstore.unity.com/packages/3d/animations/vr-mocap-htc-vive-motion-capture-135773)
+
+IKinima Orion (Deprecated)
+
