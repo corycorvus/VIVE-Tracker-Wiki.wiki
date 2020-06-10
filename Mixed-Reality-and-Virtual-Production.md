@@ -26,6 +26,13 @@
 
 [Creating Mixed Reality Trailers and Livestreams](https://www.youtube.com/watch?v=UEcvZIYpS38)
 
+[Testing the VIVE Tracker + UE4 Virtual Camera](https://www.youtube.com/watch?v=M2qhJbBEsiY)
+
+[Setting Up a Virtual Camera | VIVE Pro + UE4](https://www.youtube.com/watch?v=Xu6o8ePeFs4)
+
+[Dual Follow Focus + Dual VIVE Tracker](https://youtu.be/QSVueDjI86g)
+Encoding focus for Mixed Reality using 2 follow focuses and 2 VIVE Trackers
+
 ### Unreal Engine Blueprints & Projects
 
 [UE 4.24 VIVE Camera Rig Project](https://hsen.co/Home/2020/06/08/vive-cam-rig-4-24/)
