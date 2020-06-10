@@ -4,6 +4,8 @@
 
 ### Mixed Reality Guides
 
+[LIV Create Mixed Reality with Vive and Rift](https://liv.tv/blog/create-mixed-reality-with-vive-and-rift)
+
 [About “Mixed Reality” (and a how-to part 1)](https://medium.com/@dariony/about-mixed-reality-and-a-how-to-part-1-28387e792a4)
 
 [Mixed Reality Videos Steam Discussion](https://steamcommunity.com/app/358720/discussions/0/405694031549662100/)
