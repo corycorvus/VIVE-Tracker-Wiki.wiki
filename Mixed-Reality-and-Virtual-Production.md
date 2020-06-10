@@ -14,7 +14,7 @@
 
 [How To Make A Mixed Reality Video And Livestream From Two Realities](https://uploadvr.com/make-mixed-reality-video-livestream-two-realities/)
 
-## Virtual Production Guides
+## Virtual Production Guides 🖥️👩‍🎤🎥
 
 [Using Virtual Cameras In GameDev & Filmmaking](https://80.lv/articles/using-virtual-cameras-in-gamedev-filmmaking/)
 
