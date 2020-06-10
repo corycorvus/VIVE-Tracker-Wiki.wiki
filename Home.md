@@ -74,14 +74,8 @@ Welcome to the VIVE Tracker Wiki!
 
 ## Code
 
-[An example Unreal Engine Virtual Production Project](https://github.com/MiloMindbender/UE4VirtualProduction)
 
 [Unreal Tracker Jitter Test](https://github.com/MiloMindbender/UE4VirtualProduction/tree/master/TrackerTest)
-
-[Unreal Engine VIVE Mocap Kit](https://www.unrealengine.com/marketplace/en-US/product/vive-mocap-kit)
-
-[VIVE IK Demo](https://github.com/JamesBear/vive_ik_demo)
-A full body tracking demo using HTC VIVE and Trackers
 
 [VIVE Tracker Experience Prototypes](https://github.com/ViveSoftware/ViveTrackerExperiencePrototype)
 
