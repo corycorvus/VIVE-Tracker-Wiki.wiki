@@ -32,6 +32,8 @@
 
 [Dual Follow Focus + Dual VIVE Tracker](https://youtu.be/QSVueDjI86g)
 
+[VIVE Tracker Roles Tutorial](https://youtu.be/tyIM6VTtc_w)
+
 
 ### Unreal Engine Blueprints & Projects
 
