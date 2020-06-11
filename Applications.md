@@ -2,6 +2,8 @@
 
 SelfieTennis
 
+Blade and Sorcery
+
 Arizona Sunshine
 
 Climbey
