@@ -32,7 +32,7 @@ Welcome to the VIVE Tracker Wiki!
 
 
 ## Official Files
-[VIVE Tracker (2018) Developer Guideline v1.4](https://dcnpy7o9bh2w4.cloudfront.net/wp-content/uploads/sites/8/2018/04/02032821/HTC-Vive-Tracker-2018-Developer-Guidelines_v1.4.pdf)
+[VIVE Tracker (2018) Developer Guideline v1.5](https://dcnpy7o9bh2w4.cloudfront.net/wp-content/uploads/sites/8/2018/04/09111150/HTC-Vive-Tracker-2018-Developer-Guidelines_v1.5.pdf)
 
 [VIVE Tracker (2017) Developer Guideline v1.5](https://dl.vive.com/Tracker/Guideline/HTC_Vive_Tracker_Developer_Guidelines_v1.5.pdf)
 
