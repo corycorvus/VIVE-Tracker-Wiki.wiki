@@ -6,6 +6,8 @@ _Image Credit: Croteam_
 
 [VIVE IK Demo](https://github.com/ViveSoftware/vive_ik_demo)
 
+[GlyconVR](https://www.glycon3d.com/)
+
 [Brekel OpenVR Recorder](https://brekel.com/openvr-recorder/)
 
 [UE Vive Mocap Kit Asset](https://www.unrealengine.com/marketplace/en-US/product/vive-mocap-kit)
