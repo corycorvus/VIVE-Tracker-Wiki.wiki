@@ -1,5 +1,10 @@
 ![tracker attach camera](https://user-images.githubusercontent.com/3579516/82114770-88972100-9713-11ea-9abc-664a4c482d93.png)
 
+### Community
+
+[UE4 Virtual Production Facebook Group](https://www.facebook.com/groups/virtualproduction/)
+
+
 ### Mixed Reality Guides
 
 [LIV Create Mixed Reality with Vive and Rift](https://liv.tv/blog/create-mixed-reality-with-vive-and-rift)
