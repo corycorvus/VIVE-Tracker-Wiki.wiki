@@ -114,7 +114,7 @@ OpenVR: X(right), Y(up), Z(backward)
 
 ## Base Station Versions
 
-_Base Station Version 1.0 (Both Tracker versions supported)_
+_Base Station Version 1.0_
 
 Max: 2 stations (3.5x3.5 meters)
 
@@ -122,7 +122,7 @@ FOV: 120°
 
 ![base_station_01](https://user-images.githubusercontent.com/3579516/81875730-bde61800-9535-11ea-9744-f8d97b5fad18.jpg)
 
-_Base Station Version 2.0 (Tracker (2018) supported)_
+_Base Station Version 2.0_
 
 Max: 4 stations (10x10 meters)
 
