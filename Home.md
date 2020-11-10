@@ -132,6 +132,8 @@ Simple ways for using the Vive Tracker with SteamVR 2.0
 
 [VIVE Tracker cover for chroma key(Green screen)](https://www.thingiverse.com/thing:3334805)
 
+[VIVE Lip Tracker Mount](https://github.com/corycorvus/VIVE-Tracker-Wiki/files/5518930/HTC_VIVE_Lip_Tracker_Mount.zip)
+
 
 ## Official Store
 [VIVE Tracker](https://www.vive.com/us/vive-tracker/)
